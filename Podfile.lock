@@ -1,46 +1,38 @@
 PODS:
-  - CocoaLumberjack (3.5.1):
-    - CocoaLumberjack/Core (= 3.5.1)
-  - CocoaLumberjack/Core (3.5.1)
   - Cuckoo (0.12.0)
-  - SDWebImage/Core (5.0.0-beta5)
-  - SDWebImageSVGCoder (0.1.0):
-    - SDWebImage/Core (>= 5.0.0-beta3)
-    - SVGKit (>= 2.1)
-  - SVGKit (2.1.0):
-    - CocoaLumberjack (~> 3.0)
-  - SVProgressHUD (2.2.5)
-  - Swifter (1.4.5)
-  - Swinject (2.5.0)
+  - SDWebImage/Core (5.21.5)
+  - SDWebImageSVGCoder (1.8.0):
+    - SDWebImage/Core (~> 5.6)
+  - SVProgressHUD (2.3.1):
+    - SVProgressHUD/Core (= 2.3.1)
+  - SVProgressHUD/Core (2.3.1)
+  - Swifter (1.4.7)
+  - Swinject (2.9.1)
 
 DEPENDENCIES:
   - Cuckoo (= 0.12.0)
   - SDWebImageSVGCoder
   - SVProgressHUD
   - Swifter (~> 1.4.5)
-  - Swinject (~> 2.5.0)
+  - Swinject
 
 SPEC REPOS:
-  https://github.com/cocoapods/specs.git:
-    - CocoaLumberjack
+  trunk:
     - Cuckoo
     - SDWebImage
     - SDWebImageSVGCoder
-    - SVGKit
     - SVProgressHUD
     - Swifter
     - Swinject
 
 SPEC CHECKSUMS:
-  CocoaLumberjack: 2101f8a5508197a305e737d16c5c2e9e2157628c
   Cuckoo: d30b6c149e52ffbcfe6b4a9543e4627d08947274
-  SDWebImage: fd609df53c0f55fdcd4705bd14c01c9d5c348d0c
-  SDWebImageSVGCoder: 4a76d483b2f8b416b6888c33422f581d1c90e340
-  SVGKit: 8a2fc74258bdb2abb54d3b65f3dd68b0277a9c4d
-  SVProgressHUD: 1428aafac632c1f86f62aa4243ec12008d7a51d6
-  Swifter: eb2bc1d192a1c09169c7fefd01971565fa940521
-  Swinject: 82cdb851f63f91bba974e3eca1d69780f2f7677e
+  SDWebImage: e9c98383c7572d713c1a0d7dd2783b10599b9838
+  SDWebImageSVGCoder: 8e10c8f6cc879c7dfb317b284e13dd589379f01c
+  SVProgressHUD: 4837c74bdfe2e51e8821c397825996a8d7de6e22
+  Swifter: 2327ef5d872c638aebab79646ce494af508b0c8f
+  Swinject: a827d508c6270da03ec74e558e728917a888fa9b
 
-PODFILE CHECKSUM: 279ed38a1a57493219b297a48cc702684fb3124b
+PODFILE CHECKSUM: b94b258b8a1bc2c2e1866a280d6aef0126242b41
 
-COCOAPODS: 1.5.3
+COCOAPODS: 1.16.2
